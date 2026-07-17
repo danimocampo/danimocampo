@@ -11,4 +11,4 @@
 
 ### 📬 Connect with me
 - [LinkedIn](https://www.linkedin.com/in/your-profile-placeholder)
-- [Email](mailto:dani.m.ocampo@gmail.com)[cite: 1]
+- [Email](mailto:dani.m.ocampo@gmail.com)
